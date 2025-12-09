@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "fWzFw5sYsZ/WkkVLiPVocAPcf8h8R+hc+/q1fKTO1NI=",
+  "Source": "KVStore",
+  "BasePath": "_content/KVStore",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
